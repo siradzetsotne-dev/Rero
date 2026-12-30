@@ -653,3 +653,6 @@ nav a:hover {
         white-space: nowrap;
     }
 }
+#nl-badge-frame {
+    display: none !important;
+}
