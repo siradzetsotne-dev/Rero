@@ -9,7 +9,9 @@
     font-family: Georgia, serif;
     margin-bottom: 100px;
 }
-
+.info4{
+    padding: 10px;
+}
 .wine1:nth-last-of-type(-n+3) > img {
     width: 22%;
     max-height: 400px;
@@ -91,5 +93,228 @@
 
     .wine-columns p {
         font-size: 16px;
+    }
+}
+
+
+/* ==============================
+   TABLET - 1024px
+============================== */
+
+@media (max-width: 1024px) {
+
+    .wine1 {
+        width: 94%;
+        min-height: auto;
+        padding: 35px 0;
+        margin-bottom: 60px;
+        border-radius: 20px;
+        border: 3px solid #5F1E1C;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .wine1 > img {
+        position: static;
+        transform: none;
+        width: 30%;
+        height: 350px;
+        flex: 0 0 30%;
+        object-fit: contain;
+        margin: 0;
+    }
+
+    .wine1:nth-last-of-type(-n+3) > img {
+        width: 30%;
+        max-height: 350px;
+    }
+
+    .wine1 .info4 {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .wine1 h1 {
+        margin: 0 0 25px;
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .wine-columns {
+        margin-left: 0;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .wine-columns p {
+        font-size: 16px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+
+    .wine-right h3 {
+        font-size: 18px;
+        line-height: 1.4;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ==============================
+   MOBILE - 768px
+============================== */
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .wine1 {
+        width: 92%;
+        min-height: auto;
+        margin: 0 auto 55px;
+        padding: 25px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* WINE IMAGE */
+
+    .wine1 > img,
+    .wine1:nth-last-of-type(-n+3) > img {
+        position: static;
+        transform: none;
+
+        display: block;
+        width: 100%;
+        max-width: 330px;
+        height: 320px;
+        flex: none;
+
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    /* INFORMATION */
+
+    .wine1 .info4 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .wine1 h1 {
+        width: 100%;
+        margin: 0 0 25px;
+        font-size: 27px;
+        text-align: center;
+        line-height: 1.3;
+    }
+
+    /* TWO COLUMNS */
+
+    .wine-columns {
+        width: 100%;
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .wine-columns p {
+        font-size: 15px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .wine-columns b {
+        color: #777;
+    }
+
+    .wine-right h3 {
+        font-size: 17px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+}
+
+
+/* ==============================
+   SMALL PHONES - 480px
+============================== */
+
+@media (max-width: 480px) {
+
+    .wine1 {
+        width: 92%;
+        padding: 20px 0;
+        margin-bottom: 40px;
+        border-radius: 20px;
+        border: 3px solid #5F1E1C;
+    }
+
+    .wine1 > img,
+    .wine1:nth-last-of-type(-n+3) > img {
+        width: 100%;
+        max-width: 280px;
+        height: 280px;
+    }
+
+    .wine1 h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .wine-columns {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .wine-columns p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .wine-right h3 {
+        font-size: 18px;
+    }
+}
+
+
+/* ==============================
+   VERY SMALL PHONES - 360px
+============================== */
+
+@media (max-width: 360px) {
+
+    .wine1 {
+        width: 94%;
+        border-radius: 20px;
+        border: 3px solid #5F1E1C;
+    }
+
+    .wine1 > img,
+    .wine1:nth-last-of-type(-n+3) > img {
+        height: 240px;
+    }
+
+    .wine1 h1 {
+        font-size: 22px;
+    }
+
+    .wine-columns p {
+        font-size: 15px;
     }
 }

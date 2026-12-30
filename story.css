@@ -311,3 +311,228 @@ main > h3:nth-of-type(3) {
         transform: translateY(0);
     }
 }
+
+/* ==============================
+   RESPONSIVE - TABLET
+============================== */
+
+@media (max-width: 1024px) {
+
+    main {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    main > h2 {
+        font-size: 65px;
+        padding: 20px;
+    }
+
+    main > h3 {
+        font-size: 45px;
+        padding: 0 20px;
+        margin-bottom: 20px;
+    }
+
+    .info2,
+    .info3,
+    .info4 {
+        width: 100%;
+        padding: 20px;
+        gap: 25px;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .info2 p,
+    .info3 p,
+    .info4 p {
+        flex: 1;
+        min-width: 0;
+        font-size: 21px;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+    }
+
+    .info2 img,
+    .info3 img,
+    .info4 img {
+        width: 45%;
+        height: 380px;
+        flex: 0 1 45%;
+        min-width: 0;
+        object-fit: cover;
+    }
+
+    .info4 img {
+        width: 45%;
+    }
+}
+
+
+/* ==============================
+   RESPONSIVE - MOBILE
+============================== */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    /* HEADINGS */
+
+    main > h2 {
+        font-size: 42px;
+        padding: 20px 15px;
+        line-height: 1.2;
+    }
+
+    main > h3 {
+        font-size: 30px;
+        padding: 0 15px;
+        margin: 35px 0 20px;
+        line-height: 1.2;
+    }
+
+    /* ALL SECTIONS */
+
+    .info2,
+    .info3,
+    .info4 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        gap: 20px;
+        margin-bottom: 35px;
+        align-items: stretch;
+    }
+
+    /* TEXT */
+
+    .info2 p,
+    .info3 p,
+    .info4 p {
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+        font-size: 17px;
+        line-height: 1.8;
+        margin: 0;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    /* IMAGES */
+
+    .info2 img,
+    .info3 img,
+    .info4 img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 260px;
+        flex: none;
+        object-fit: cover;
+        object-position: center;
+        margin: 0;
+    }
+
+    /* ANIMATIONS */
+
+    .info2 p,
+    .info3 p,
+    .info4 p,
+    .info2 img,
+    .info3 img,
+    .info4 img {
+        animation-duration: 0.8s;
+    }
+
+    .info2 img:hover,
+    .info3 img:hover,
+    .info4 img:hover {
+        transform: none;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        padding: 25px 15px;
+    }
+
+    .footer-box {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .map-box iframe {
+        width: 100%;
+        max-width: 100%;
+        height: 250px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding: 15px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
+    }
+
+    /* GO TOP */
+
+    .goTop {
+        z-index: 1000;
+    }
+}
+
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 380px) {
+
+    main > h2 {
+        font-size: 36px;
+    }
+
+    main > h3 {
+        font-size: 26px;
+    }
+
+    .info2 p,
+    .info3 p,
+    .info4 p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .info2 img,
+    .info3 img,
+    .info4 img {
+        height: 220px;
+    }
+}
