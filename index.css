@@ -109,3 +109,295 @@
     }
 
 }
+
+/* =====================================
+   TABLET - 1024px
+===================================== */
+
+@media (max-width: 1024px) {
+
+    /* WINE BOTTLES */
+    .wines {
+        width: 94%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px 20px;
+        align-items: end;
+    }
+
+    .wines > div {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .wines img {
+        width: 100%;
+        height: 280px;
+        object-fit: contain;
+        transform: none !important;
+    }
+
+    .wines p {
+        font-size: 16px;
+        line-height: 1.4;
+        margin-top: 12px;
+    }
+
+    /* GALLERY */
+    .potos {
+        width: 100%;
+        height: auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: 260px;
+        gap: 4px;
+    }
+
+    .potos a {
+        width: 100%;
+        height: 100%;
+        min-width: 0;
+    }
+
+    .potos a:nth-child(3),
+    .potos a:nth-child(4) {
+        grid-column: span 1;
+    }
+
+    .potos img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* INFORMATION */
+    .info1 {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 40px 35px;
+        background-size: 35% auto;
+        background-position: right center;
+    }
+
+    .info1 h2 {
+        font-size: 38px;
+    }
+
+    .info1 p {
+        width: 65%;
+        max-width: 600px;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .info1 button {
+        width: 180px;
+        max-width: 100%;
+    }
+}
+
+
+/* =====================================
+   MOBILE - 600px
+===================================== */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* WINE BOTTLES */
+    .wines {
+        width: 94%;
+        margin: 25px auto 35px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 12px;
+    }
+
+    .wines > div {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .wines img {
+        display: block;
+        width: 100%;
+        height: 190px;
+        object-fit: contain;
+        object-position: center bottom;
+        transform: none !important;
+    }
+
+    .wines p {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.4;
+        overflow-wrap: break-word;
+    }
+
+    /* GALLERY */
+    .potos {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: 190px;
+        gap: 3px;
+        margin: 0;
+    }
+
+    .potos a {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .potos a:nth-child(3),
+    .potos a:nth-child(4) {
+        grid-column: span 1;
+    }
+
+    .potos img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* INFORMATION */
+    .info1 {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+        padding: 30px 20px 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-image: none;
+        border-top: 3px solid #5F1E1C;
+    }
+
+    .info1 h2 {
+        width: 100%;
+        font-size: 30px;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .info1 p {
+        width: 100%;
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .info1 .btnss {
+        width: 100%;
+    }
+
+    .info1 button {
+        width: 170px;
+        max-width: 100%;
+        height: 45px;
+        font-size: 15px;
+        margin-top: 20px;
+    }
+
+    /* FOOTER */
+    .footer {
+        width: 100%;
+        padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .footer-box {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-box h2 {
+        font-size: 21px;
+    }
+
+    .footer-box p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .map-box {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .map-box iframe {
+        width: 100%;
+        height: 220px;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+    /* BACK TO TOP */
+    .goTop {
+        width: 42px;
+        height: 42px;
+        bottom: 15px;
+        right: 12px;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE - 380px
+===================================== */
+
+@media (max-width: 380px) {
+
+    .wines img {
+        height: 165px;
+    }
+
+    .wines p {
+        font-size: 13px;
+    }
+
+    .potos {
+        grid-auto-rows: 155px;
+    }
+
+    .info1 {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .info1 h2 {
+        font-size: 26px;
+    }
+
+}
