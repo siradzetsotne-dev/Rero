@@ -1,0 +1,581 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.goTop {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #5F1E1C;
+    color: white;
+    border: none;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 10000;
+}
+main{
+    background-color: #F8F6EE;
+    position: relative;
+    background-image: url("ec0249a6-b63f-4316-a713-d5ded19fb06f.png");
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: contain;
+}
+nav{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 290px;
+    img{
+        border-radius: 50px;
+        object-fit: cover;
+        margin-top: 150px;
+        width: 40%;
+        height: 300px;
+        object-fit: contain;
+    }
+    ul{
+        display: flex;
+        list-style: none;
+        color: black;
+        gap: 40px;
+        font-size: 20px;
+        width: auto;
+        a{
+            text-decoration: none;
+            color: #5F1E1C;
+        }
+    }
+}
+.bc{
+    width: auto;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.footer {
+    background-color: #f8f5ed;
+    padding: 70px 9% 20px;
+    color: #38332e;
+    border-top: 1px solid #e5ded0;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.footer-box h2 {
+    font-size: 25px;
+    color: #651c20;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.footer-line {
+    width: 45px;
+    height: 3px;
+    background-color: #8b3037;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.footer-box p i {
+    color: #8b3037;
+    margin-right: 8px;
+}
+
+.address-info {
+    padding-left: 25px;
+    font-size: 14px !important;
+    color: #77716b;
+}
+
+.brand-name {
+    margin-top: 35px;
+    font-size: 18px !important;
+    color: #651c20;
+    letter-spacing: 1px;
+}
+
+/* SOCIAL ICONS */
+
+.socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.socials a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #a6ae68;
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background-color: #651c20;
+    transform: translateY(-5px);
+}
+
+/* GOOGLE MAP */
+
+.map-box iframe {
+    width: 100%;
+    height: 230px;
+    border: 1px solid #e3d9ca !important;
+    border-radius: 12px;
+    display: block;
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 55px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #e5ded0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #888078;
+}
+
+
+/* RESPONSIVE */
+
+
+
+
+
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.socials a {
+    width: 40px;
+    height: 40px;
+    background-color: #AFB96C;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer-box button {
+    background-color: #AFB96C;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.footer-box button:hover {
+    background-color: #929D50;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav {
+    animation: navDown 1s ease both;
+}
+
+nav .left {
+    animation: leftEnter 1s ease both;
+    animation-delay: 0.3s;
+}
+
+nav .right {
+    animation: rightEnter 1s ease both;
+    animation-delay: 0.3s;
+}
+
+nav img {
+    animation: logoAppear 1.3s ease both;
+    animation-delay: 0.5s;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #8b3037;
+}
+
+
+/* =================================
+   WINE BOTTLES
+================================= */
+
+.wines > div {
+    opacity: 0;
+    animation: wineEnter 1s ease-out forwards;
+}
+
+.wines > div:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.wines > div:nth-child(2) {
+    animation-delay: 0.6s;
+}
+
+.wines > div:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.wines > div:nth-child(4) {
+    animation-delay: 1.2s;
+}
+
+.wines > div:nth-child(5) {
+    animation-delay: 1.5s;
+}
+
+.wines > div:nth-child(even) {
+    animation-name: wineRight;
+}
+
+.wines img {
+    transition: transform 0.5s ease;
+}
+
+
+
+/* =================================
+   GALLERY ANIMATIONS
+================================= */
+
+.potos a {
+    opacity: 0;
+    animation: galleryAppear 1.2s ease forwards;
+}
+
+.potos a:nth-child(1) {
+    animation-delay: 0.5s;
+}
+
+.potos a:nth-child(2) {
+    animation-delay: 0.7s;
+}
+
+.potos a:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.potos a:nth-child(4) {
+    animation-delay: 1.1s;
+}
+
+.potos a:nth-child(5) {
+    animation-delay: 1.3s;
+}
+
+.potos a:nth-child(6) {
+    animation-delay: 1.5s;
+}
+
+.potos img {
+    transition: transform 0.7s ease;
+}
+
+.potos a:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =================================
+   INFORMATION SECTION
+================================= */
+
+.info1 h2 {
+    opacity: 0;
+    animation: textUp 1s ease forwards;
+    animation-delay: 0.5s;
+}
+
+.info1 p {
+    opacity: 0;
+    animation: textUp 1.2s ease forwards;
+    animation-delay: 0.8s;
+}
+
+.info1 .btnss {
+    opacity: 0;
+    animation: textUp 1s ease forwards;
+    animation-delay: 1.2s;
+}
+
+.info1 button {
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.info1 button:hover {
+    background-color: #8b3037;
+    transform: translateY(-4px);
+}
+
+
+/* =================================
+   FOOTER ANIMATIONS
+================================= */
+
+.footer-box:nth-child(1) {
+    animation: leftEnter 1s ease both;
+    animation-delay: 0.3s;
+}
+
+.footer-box:nth-child(2) {
+    animation: textUp 1s ease both;
+    animation-delay: 0.5s;
+}
+
+.footer-box:nth-child(3) {
+    animation: rightEnter 1s ease both;
+    animation-delay: 0.7s;
+}
+
+.footer-bottom {
+    animation: textUp 1s ease both;
+    animation-delay: 1s;
+}
+
+
+/* =================================
+   GO TOP BUTTON
+================================= */
+
+.goTop {
+    transition: 0.3s ease;
+}
+
+.goTop:hover {
+    transform: translateY(-6px);
+    background-color: #8b3037;
+}
+
+
+/* =================================
+   KEYFRAMES
+================================= */
+
+@keyframes navDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes leftEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes rightEnter {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes wineEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-120px) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) translateY(0);
+    }
+}
+
+@keyframes wineRight {
+    from {
+        opacity: 0;
+        transform: translateX(120px) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) translateY(0);
+    }
+}
+
+@keyframes galleryAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.85) translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes textUp {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    nav,
+    nav *,
+    .wines > div,
+    .potos a,
+    .info1 h2,
+    .info1 p,
+    .info1 .btnss,
+    .footer-box,
+    .footer-bottom {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 800px) {
+    .footer {
+        flex-direction: column;
+        padding: 40px 7%;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+}
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .map-box {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .map-box {
+        grid-column: auto;
+    }
+
+    .map-box iframe {
+        height: 250px;
+    }
+
+}

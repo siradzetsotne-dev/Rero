@@ -1,0 +1,111 @@
+.wines {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    align-items: end;
+    text-align: center;
+}
+
+.wines > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.wines img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    object-position: center bottom;
+    display: block;
+    transform-origin: center bottom;
+}
+
+/* პირველი სამი ბოთლი */
+.wines .w1 img,
+.wines .w2 img,
+.wines .w3 img {
+    transform: scale(1.4);
+}
+
+/* მეოთხე ბოთლი */
+.wines .w4 img {
+    transform: scale(0.9);
+}
+
+/* მეხუთე ბოთლი */
+.wines .w5 img {
+    transform: scale(1.4);
+}
+
+.wines p {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.wines p {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.potos {
+    width: 100%;
+    height: 850px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr;
+}
+
+.potos a {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.potos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.potos a:nth-child(4) {
+    grid-column: span 2;
+}
+.potos a:nth-child(3) {
+    grid-column: span 2;
+}
+.info1{
+    margin-top: 10px;
+    width: 100%;
+    height: 500px;
+    display: flex;flex-direction: column;
+    padding-left: 150px;
+    background-image: url("c51d4c73-e943-4b2e-a7c5-106919b188cd.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: contain;
+    border-top: 3px solid #5F1E1C;
+    h2{
+        font-size: 50px;
+    }
+    p{
+        font-size: 20px;
+        width: 600px;
+        color: gray;
+    }
+    button{
+        background-color: #5F1E1C;
+        border-radius: 20px;
+        width: 20%;
+        height: 50px;
+        font-size: 20px;
+        color: white;
+        margin-top: 30px;
+    }
+
+}

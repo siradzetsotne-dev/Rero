@@ -1,0 +1,230 @@
+.fotos2 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+.fotos2 img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+
+/* ==============================
+   GALLERY PHOTOS
+============================== */
+
+.fotos2 img {
+    opacity: 0;
+    animation: photoAppear 1.2s ease forwards;
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+/* პირველი რიგი */
+
+.fotos2 img:nth-child(1) {
+    animation-name: photoLeft;
+    animation-delay: 0.2s;
+}
+
+.fotos2 img:nth-child(2) {
+    animation-name: photoUp;
+    animation-delay: 0.4s;
+}
+
+.fotos2 img:nth-child(3) {
+    animation-name: photoRight;
+    animation-delay: 0.6s;
+}
+
+/* მეორე რიგი */
+
+.fotos2 img:nth-child(4) {
+    animation-name: photoLeft;
+    animation-delay: 0.8s;
+}
+
+.fotos2 img:nth-child(5) {
+    animation-name: photoDown;
+    animation-delay: 1s;
+}
+
+.fotos2 img:nth-child(6) {
+    animation-name: photoRight;
+    animation-delay: 1.2s;
+}
+
+/* მესამე რიგი */
+
+.fotos2 img:nth-child(7) {
+    animation-name: photoUp;
+    animation-delay: 1.4s;
+}
+
+.fotos2 img:nth-child(8) {
+    animation-name: photoLeft;
+    animation-delay: 1.6s;
+}
+
+.fotos2 img:nth-child(9) {
+    animation-name: photoDown;
+    animation-delay: 1.8s;
+}
+
+/* მეოთხე რიგი */
+
+.fotos2 img:nth-child(10) {
+    animation-name: photoRight;
+    animation-delay: 2s;
+}
+
+.fotos2 img:nth-child(11) {
+    animation-name: photoUp;
+    animation-delay: 2.2s;
+}
+
+.fotos2 img:nth-child(12) {
+    animation-name: photoLeft;
+    animation-delay: 2.4s;
+}
+
+
+/* ==============================
+   PHOTO HOVER
+============================== */
+
+.fotos2 img:hover {
+    transform: scale(1.4);
+    z-index: 2;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   FOOTER ANIMATIONS
+============================== */
+
+.footer-box:nth-child(1) {
+    animation: photoLeft 1s ease both;
+    animation-delay: 0.3s;
+}
+
+.footer-box:nth-child(2) {
+    animation: photoUp 1s ease both;
+    animation-delay: 0.5s;
+}
+
+.footer-box:nth-child(3) {
+    animation: photoRight 1s ease both;
+    animation-delay: 0.7s;
+}
+
+.footer-bottom {
+    animation: photoUp 1s ease both;
+    animation-delay: 1s;
+}
+
+
+/* ==============================
+   KEYFRAMES
+============================== */
+
+@keyframes photoLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+@keyframes photoRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+@keyframes photoUp {
+    from {
+        opacity: 0;
+        transform: translateY(70px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes photoDown {
+    from {
+        opacity: 0;
+        transform: translateY(-70px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes photoAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ==============================
+   REDUCED MOTION
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .fotos2 img,
+    .footer-box,
+    .footer-bottom {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+/* ტელეფონისთვის */
+@media (max-width: 768px) {
+    .fotos2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+    }
+
+    .fotos2 img {
+        height: 250px;
+    }
+}
